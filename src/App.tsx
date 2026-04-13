@@ -1,9 +1,7 @@
+import { AnaSayac } from './screens/AnaSayac';
+
 function App() {
-  return (
-    <>
-      <h1>Vite + React</h1>
-    </>
-  )
+  return <AnaSayac />;
 }
 
-export default App
+export default App;
