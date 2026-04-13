@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hata Sayfası</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#27313e",
+                    "tertiary": "#bdc7d8",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdad7",
+                    "on-tertiary-container": "#212a37",
+                    "surface-tint": "#adc6ff",
+                    "on-tertiary-fixed-variant": "#3e4755",
+                    "secondary-container": "#a40217",
+                    "on-error": "#690005",
+                    "on-secondary-fixed": "#410004",
+                    "primary-fixed-dim": "#adc6ff",
+                    "surface-container-low": "#141b2b",
+                    "surface-variant": "#2e3545",
+                    "on-primary-container": "#00285d",
+                    "on-surface-variant": "#c2c6d6",
+                    "on-background": "#dce2f7",
+                    "tertiary-fixed-dim": "#bdc7d8",
+                    "primary": "#adc6ff",
+                    "secondary": "#ffb3ad",
+                    "on-primary-fixed-variant": "#004395",
+                    "error-container": "#93000a",
+                    "surface": "#0c1322",
+                    "on-primary": "#002e6a",
+                    "surface-bright": "#323949",
+                    "outline-variant": "#424754",
+                    "on-secondary": "#68000a",
+                    "on-secondary-container": "#ffaea8",
+                    "on-surface": "#dce2f7",
+                    "primary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#930013",
+                    "inverse-primary": "#005ac2",
+                    "surface-container": "#191f2f",
+                    "error": "#ffb4ab",
+                    "background": "#0c1322",
+                    "primary-container": "#4d8eff",
+                    "surface-container-highest": "#2e3545",
+                    "secondary-fixed-dim": "#ffb3ad",
+                    "surface-container-lowest": "#070e1d",
+                    "inverse-surface": "#dce2f7",
+                    "tertiary-container": "#8791a1",
+                    "tertiary-fixed": "#d9e3f4",
+                    "inverse-on-surface": "#293040",
+                    "surface-container-high": "#232a3a",
+                    "surface-dim": "#0c1322",
+                    "on-primary-fixed": "#001a42",
+                    "outline": "#8c909f",
+                    "on-tertiary-fixed": "#121c28"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .monolith-gradient {
+            background: radial-gradient(circle at center, #141b2b 0%, #0c1322 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 40px rgba(77, 142, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 min-h-screen flex flex-col overflow-hidden">
+<!-- TopAppBar suppressed due to Task-Focused/Error context rule -->
+<main class="flex-grow flex items-center justify-center relative monolith-gradient">
+<!-- Environmental Depth Layers -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary/5 blur-[120px]"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-[30%] h-[30%] rounded-full bg-primary-container/5 blur-[100px]"></div>
+</div>
+<div class="relative z-10 w-full max-w-4xl px-8 flex flex-col items-center text-center">
+<!-- Kinetic Monolith Content -->
+<div class="mb-2">
+<span class="text-primary font-label text-[0.75rem] tracking-[0.2em] uppercase font-medium">HATA</span>
+</div>
+<!-- Large 404 Text - The Focal Point -->
+<h1 class="text-[clamp(8rem,20vw,16rem)] font-black leading-none tracking-tighter text-on-surface text-glow select-none">
+                404
+            </h1>
+<div class="mt-8 space-y-6 max-w-md">
+<p class="text-[1.5rem] font-headline text-on-surface-variant font-light tracking-tight">
+                    Aradığınız sayfa bulunamadı
+                </p>
+<!-- Tonal Nesting Divider (Implicit) -->
+<div class="h-[2px] w-12 bg-surface-container-high mx-auto rounded-full"></div>
+<p class="text-on-surface/40 text-sm leading-relaxed">
+                    İstediğiniz içerik başka bir boyuta taşınmış veya silinmiş olabilir. Chronos hassasiyeti ile ana merkeze dönebilirsiniz.
+                </p>
+</div>
+<!-- Primary Action - The "Orb" -->
+<div class="mt-12 group">
+<a class="inline-flex items-center gap-3 px-10 py-5 bg-primary-container text-on-primary-container font-headline font-bold text-lg rounded-full hover:bg-primary transition-all duration-300 active:scale-95 shadow-[0_0_20px_rgba(77,142,255,0.15)] group-hover:shadow-[0_0_40px_rgba(77,142,255,0.3)]" href="#">
+                    Ana Sayfaya Dön
+                    <span class="material-symbols-outlined text-xl transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</main>
+<!-- SideNavBar & BottomNavBar suppressed due to focused Error state -->
+<!-- Decorative Image / Aesthetic Asset -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 opacity-20 pointer-events-none">
+<div class="flex items-center gap-8">
+<div class="h-[1px] w-32 bg-gradient-to-r from-transparent to-outline-variant"></div>
+<span class="font-label tracking-widest text-[0.6rem] text-outline">CHRONOS PRECISION INSTRUMENTS</span>
+<div class="h-[1px] w-32 bg-gradient-to-l from-transparent to-outline-variant"></div>
+</div>
+</div>
+<!-- Minimalist Grain/Texture Overlay -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] mix-blend-overlay">
+<img alt="" class="w-full h-full object-cover" data-alt="fine-grained dark concrete texture with subtle variations in charcoal and obsidian tones for background depth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRyWDI8YIDsyeFD6Ts5h4Hf-xc0ylsbPox6EHMYMOPLutQPNsyYtCX7n40-z_paGl1Xyncvdl520Y7CMl0IYnbYSuMWM6OeBO2kzdOnPg8eePKvhTsTn0jfy8xFk0P6bYXZBBoNLXmt9UEemFHd3KTSao_Qbe5iNYjTTIcxw5ugADikDwHxMIpnDc-PCx5CN9kf6AWc0mYhhcm2rOuv0TMjwgpQaX7EmJVAzLIwi18PNKjNTJzq4_H9YJaj4LESPIq19HkNYd8oh8D"/>
+</div>
+</body></html>

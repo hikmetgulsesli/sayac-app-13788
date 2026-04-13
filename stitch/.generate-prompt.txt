@@ -1,0 +1,109 @@
+# Sayaç Uygulaması - PRD
+
+## Proje Özeti
+Basit ve minimalist bir sayaç uygulaması. Kullanıcılar sayacı artırabilir, azaltabilir ve sıfırlayabilir. Tek sayfalık, hızlı ve kullanıcı dostu bir deneyim.
+
+## Hedef Platform
+- Web (React 18 + Vite + Tailwind CSS)
+- Modern tarayıcı desteği (Chrome, Firefox, Safari, Edge)
+- Responsive tasarım (mobil ve masaüstü uyumlu)
+
+## Fonksiyonel Gereksinimler
+
+### Temel Özellikler
+1. **Sayaç Görüntüleme**
+   - Büyük, okunaklı sayı görünümü
+   - Negatif sayılar desteklenir
+   - Varsayılan başlangıç değeri: 0
+
+2. **Artır Butonu (+)**
+   - Her tıklamada sayacı 1 artırır
+   - Hover ve aktif durum animasyonları
+   - Erişilebilirlik: klavye desteği (Enter/Space)
+
+3. **Azalt Butonu (-)**
+   - Her tıklamada sayacı 1 azaltır
+   - Negatif değerlere inebilir
+   - Hover ve aktif durum animasyonları
+   - Erişilebilirlik: klavye desteği (Enter/Space)
+
+4. **Sıfırla Butonu**
+   - Sayacı 0 değerine döndürür
+   - Onay gerektirmez (basit uygulama)
+   - Hover ve aktif durum animasyonları
+   - Erişilebilirlik: klavye desteği (Enter/Space)
+
+### Kullanıcı Deneyimi
+- Anlık geri bildirim (buton tıklamaları)
+- Yumuşak geçiş animasyonları
+- Klavye navigasyonu desteği
+- Dokunmatik cihazlar için optimize edilmiş buton boyutları (min 44px)
+
+## Teknik Gereksinimler
+
+### Teknoloji Yığını
+- **Framework:** React 18
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **State Management:** React useState (yerel durum)
+- **TypeScript:** Opsiyonel, tercih edilir
+
+### Performans Gereksinimleri
+- İlk yükleme süresi < 1 saniye
+- Buton yanıt süresi < 100ms
+- Lighthouse performans skoru > 90
+
+### Erişilebilirlik (a11y)
+- ARIA etiketleri
+- Klavye navigasyonu
+- Yüksek kontrast renkler
+- Ekran okuyucu uyumlu
+
+## UI/UX Gereksinimleri
+
+### Renk Paleti
+- **Arka Plan:** Beyaz veya çok açık gri (#f9fafb)
+- **Birincil Renk:** Mavi (#3b82f6) - Artır butonu
+- **İkincil Renk:** Kırmızı (#ef4444) - Azalt butonu
+- **Nötr Renk:** Gri (#6b7280) - Sıfırla butonu
+- **Metin:** Koyu gri (#1f2937)
+
+### Tipografi
+- **Sayaç Sayısı:** 6xl (3.75rem) veya daha büyük
+- **Buton Metinleri:** lg (1.125rem)
+- **Font:** Sistem fontu veya Inter
+
+### Düzen
+- Merkezi hizalama
+- Dikey düzen: Sayı üstte, butonlar altta
+- Butonlar yatay sıralanmış
+- Yeterli boşluk (padding/gap)
+
+## Ekranlar (Screens)
+
+| # | Ekran Adı | Tür | Açıklama |
+|---|-----------|-----|----------|
+| 1 | Ana Sayaç | main-view | Merkezi sayaç görünümü, artır/azalt/sıfırla butonları |
+| 2 | Boş Durum | empty-state | İlk yükleme durumu (sayı = 0) |
+| 3 | Hata Sayfası | error-page | 404 veya beklenmeyen hata durumları |
+
+## Veritabanı Gereksinimleri
+- Veritabanı gerekmez - tüm durum tarayıcıda (React state) tutulur
+- Sayfa yenilendiğinde sayaç sıfırlanır (by design - basitlik için)
+
+## Gelecek Geliştirmeler (Opsiyonel)
+- LocalStorage ile sayacı hatırlama
+- Adım boyutu ayarı (1 yerine N artır/azalt)
+- Sayaç geçmişi
+- Klavye kısayolları (yukarı/aşağı ok tuşları)
+
+Generate a SEPARATE screen design for EVERY page, view, modal, dialog, tab panel, and settings screen described in this PRD. Do NOT skip ANY screen — even if it seems minor.
+
+MANDATORY SCREENS:
+- If the PRD mentions "settings" or "ayarlar" → generate a Settings screen
+- If the PRD mentions tabs or bottom navigation → generate EACH tab view as a separate screen
+- If the PRD mentions modals (statistics, help, share, confirmation) → generate each as a separate screen
+- If the PRD mentions error states, empty states, loading states → generate those too
+- Generate at least as many screens as there are distinct views/pages/modals in the PRD
+
+All visible text must be in Turkish. Use a dark, modern theme.
