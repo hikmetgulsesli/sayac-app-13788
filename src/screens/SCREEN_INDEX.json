@@ -1,0 +1,38 @@
+[
+  {
+    "screenId": "6be5a801e51e4f1da743248c1c902554",
+    "title": "Sayaç Uygulaması PRD",
+    "componentName": "SayacUygulamasiPrd",
+    "file": "src/screens/SayacUygulamasiPrd.tsx",
+    "buttons": 0,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "02a444da68c5442fba9d01a0bf46f0fa",
+    "title": "Ana Sayaç",
+    "componentName": "AnaSayac",
+    "file": "src/screens/AnaSayac.tsx",
+    "buttons": 8,
+    "inputs": 0,
+    "links": 3
+  },
+  {
+    "screenId": "eb0ac569eddc4155aed504244ece01f4",
+    "title": "Boş Durum (0)",
+    "componentName": "BosDurum0",
+    "file": "src/screens/BosDurum0.tsx",
+    "buttons": 6,
+    "inputs": 0,
+    "links": 6
+  },
+  {
+    "screenId": "42cb5317ed604c6ea1783c9b130bde35",
+    "title": "Hata Sayfası",
+    "componentName": "HataSayfasi",
+    "file": "src/screens/HataSayfasi.tsx",
+    "buttons": 0,
+    "inputs": 0,
+    "links": 1
+  }
+]
